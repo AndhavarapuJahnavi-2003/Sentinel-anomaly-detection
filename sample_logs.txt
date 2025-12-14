@@ -1,0 +1,6 @@
+[INFO] Application started successfully
+[INFO] User login successful
+[DEBUG] Fetching data from database
+[WARN] Disk usage is above 75%
+[ERROR] Database connection failed
+[CRITICAL] Unauthorized access attempt
